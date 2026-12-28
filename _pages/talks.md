@@ -6,7 +6,9 @@ permalink: /talks/
 
 # Talks
 
-I have presented my work at a variety of international academic conferences, including the General Conference of the European Consortium for Political Research (ECPR), the European Communication Conference (ECREA), the Annual Conference of the Association of Internet Researchers (AoIR), and the NordMedia Conference. Additionally, I have participated in invited panel discussions for policymakers and popular audiences.
+I regularly present my work (in progress) at a variety of international academic conferences, including the General Conference of the European Consortium for Political Research (ECPR), the European Communication Conference (ECREA), the Annual Conference of the Association of Internet Researchers (AoIR), and the NordMedia Conference. 
+
+Beyond academia, I participate in invited panel discussions for policymakers and popular audiences.
 
 <details>
 <summary><h2>Conference presentations</h2></summary>

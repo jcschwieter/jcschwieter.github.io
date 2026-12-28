@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if page.permalink == '/' %}Christian Schwieter{% else %}{{ page.title | capitalize }} – Christian Schwieter{% endif %}</title>
+    <meta name="description" content="{{ site.description | strip | escape }}">
+    <link rel="icon" href="data:,">
+    {%- comment -%}
+      ACUMIN PRO: paste your Adobe Fonts project ID between the quotes, e.g. 'abc1def'
+    {%- endcomment -%}
+    {%- assign adobe_fonts_id = 'yjv1jex' -%}
+    {% if adobe_fonts_id != '' %}<link rel="stylesheet" href="https://use.typekit.net/{{ adobe_fonts_id }}.css">{% endif %}
+    <style>
+      /* LOOK: the colours and font of the whole site are set here */
+      :root {
+        color-scheme: dark;
+        --background: #000000;
+        --text: #a9a9a9;
+        --muted: #808080;
+        --hover: #ffffff;
+        --font: acumin-pro, "Acumin Pro", "Helvetica Neue", Helvetica, Arial, sans-serif;
+        --logo-width: 220px;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--background); color: var(--text); font: 1rem/1.65 var(--font); }
+      a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+      a:hover { color: var(--hover); }
+      a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+      header { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 1.5rem; padding: 2rem 2.5rem; }
+      nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+      .external { justify-content: flex-end; }
+      nav a, .logo { text-decoration: none; }
+      nav a[aria-current] { text-decoration: underline; }
+      .logo { font-size: 1.5rem; line-height: 1.2; }
+      .logo img { display: block; width: var(--logo-width); max-width: 100%; height: auto; }
+      main { max-width: 40rem; margin: 0 auto; padding: 4rem 1.5rem 4rem; }
+      h1, h2 { font-size: 1rem; font-weight: 600; margin: 3.5rem 0 1.25rem; }
+      main > h1:first-child { margin-top: 0; }
+      p { margin: 0 0 1rem; }
+      ol, ul { list-style: none; margin: 0; padding: 0; }
+      li { margin-bottom: 1.5rem; }
+      details { margin-top: 2rem; }
+      h2 + ol + details, h2 + ul + details { margin-top: 3.5rem; }
+      summary { cursor: pointer; list-style: none; padding: 0.25rem 0; }
+      summary::-webkit-details-marker { display: none; }
+      summary h2 { display: inline; margin: 0; }
+      summary::after { content: "+"; margin-left: 0.5rem; }
+      details[open] > summary { margin-bottom: 1rem; }
+      details[open] > summary::after { content: "–"; }
+      summary:hover { color: var(--hover); }
+      summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+      [hidden] { display: none !important; }
+      .search { margin-top: 2rem; }
+      .search input { width: 100%; padding: 0.5rem 0; border: 0; border-bottom: 1px solid var(--muted); border-radius: 0; background: transparent; color: var(--text); font: inherit; appearance: none; }
+      .search input::placeholder { color: var(--muted); opacity: 1; }
+      .search input:focus { outline: none; border-color: var(--hover); box-shadow: 0 1px 0 var(--hover); }
+      .search p { margin: 0.5rem 0 0; }
+      .search p:empty { display: none; }
+      .meta { display: block; color: var(--muted); font-size: 0.9375rem; line-height: 1.5; }
+      footer { max-width: 40rem; margin: 0 auto; padding: 0 1.5rem 3rem; color: var(--muted); font-size: 0.8125rem; line-height: 1.5; }
+      .buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+      .buttons a { padding: 0.125rem 0.625rem; border: 1px solid var(--muted); border-radius: 3px; font-size: 0.75rem; line-height: 1.5; text-decoration: none; }
+      .buttons a:hover { border-color: var(--hover); }
+      /* Keeps the menu and logo in view while scrolling, except on small screens */
+      @media (min-width: 48.01rem) and (min-height: 30rem) {
+        html { scroll-padding-top: 8rem; }
+        header { position: sticky; top: 0; z-index: 1; padding-block: 1.25rem; background: var(--background); }
+      }
+      @media (max-width: 48rem) {
+        header { grid-template-columns: 1fr; justify-items: center; padding: 1.75rem 1.5rem; }
+        .logo { order: -1; }
+        nav, .external { justify-content: center; }
+        main { padding-top: 2rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Main">
+        <a href="{{ '/publications/' | relative_url }}"{% if page.permalink == '/publications/' %} aria-current="page"{% endif %}>Publications</a>
+        {%- assign talks_page = site.pages | where: 'permalink', '/talks/' | first -%}
+        {% if talks_page %}
+          <a href="{{ '/talks/' | relative_url }}"{% if page.permalink == '/talks/' %} aria-current="page"{% endif %}>Talks</a>
+        {% endif %}
+        {%- assign teaching_page = site.pages | where: 'permalink', '/teaching/' | first -%}
+        {% if teaching_page %}
+          <a href="{{ '/teaching/' | relative_url }}"{% if page.permalink == '/teaching/' %} aria-current="page"{% endif %}>Teaching</a>
+        {% endif %}
+      </nav>
+      <a class="logo" href="{{ '/' | relative_url }}">
+        {%- capture has_logo -%}{% file_exists assets/img/logo.png %}{%- endcapture -%}
+        {%- if has_logo contains 'true' -%}
+          <img src="{{ '/assets/img/logo.png' | relative_url }}" alt="Christian Schwieter">
+        {%- else -%}
+          Christian Schwieter
+        {%- endif -%}
+      </a>
+      <nav class="external" aria-label="Elsewhere">
+        <a href="https://christianschwieter.com/travel">Photography</a>
+        <a href="https://scholar.google.com/citations?user=kud_IVkAAAAJ">Google Scholar</a>
+      </nav>
+    </header>
+    <main>
+      {{ content }}
+    </main>
+    <footer>
+      Privacy: this site sets no cookies and uses no analytics. It is hosted on <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Pages</a>, which logs visitors’ IP addresses for security. Its font is loaded from <a href="https://www.adobe.com/privacy/policies/adobe-fonts.html">Adobe Fonts</a>, which receives your IP address to deliver it.
+      <br>Text and logo © Christian Schwieter. Built with <a href="https://github.com/alshedivat/al-folio">al-folio</a>.
+    </footer>
+  </body>
+</html>

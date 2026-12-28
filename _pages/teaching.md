@@ -12,8 +12,8 @@ Master’s-level teaching at the Department of Media Studies, Stockholm Universi
 
 <ul>
   <li>
-    <a href="https://www.su.se/english/education/course-catalogue/mk/mk7129">Method Project (7.5 credits)</a>
-    <span class="meta">Seminar instructor, autumn term</span>
+    <a href="https://www.su.se/english/education/course-catalogue/mk/mk7129">Method Project (HT26)</a>
+    <span class="meta">Seminar instructor</span>
     <span class="meta">Lecture: “Intro to Mixed Methods Research”</span>
   </li>
 </ul>
@@ -22,12 +22,12 @@ Master’s-level teaching at the Department of Media Studies, Stockholm Universi
 
 <ul>
   <li>
-    <a href="https://www.su.se/english/education/course-catalogue/mk/mk7129">Method Project (7.5 credits)</a>
+    <a href="https://www.su.se/english/education/course-catalogue/mk/mk7129">Method Project (HT25)</a>
     <span class="meta">Seminar instructor, autumn term</span>
   </li>
   <li>
-    <a href="https://www.su.se/english/education/course-catalogue/mk/mk7133">Media and Politics in a Globalizing World</a>
-    <span class="meta">Guest lecture: “The Hybrid Media System and Modern Far-Right Media Strategies”, spring term</span>
+    <a href="https://www.su.se/english/education/course-catalogue/mk/mk7133">Media and Politics in a Globalizing World (VT25)</a>
+    <span class="meta">Guest lecture: “The Hybrid Media System and Modern Far-Right Media Strategies”</span>
   </li>
 </ul>
 
@@ -35,11 +35,11 @@ Master’s-level teaching at the Department of Media Studies, Stockholm Universi
 
 <ul>
   <li>
-    <a href="https://www.su.se/english/education/course-catalogue/mk/mk7129">Method Project (7.5 credits)</a>
-    <span class="meta">Seminar co-instructor, autumn term</span>
+    <a href="https://www.su.se/english/education/course-catalogue/mk/mk7129">Method Project (HT24)</a>
+    <span class="meta">Seminar co-instructor</span>
   </li>
   <li>
-    <a href="https://www.su.se/english/education/course-catalogue/mk/mk7133">Media and Politics in a Globalizing World</a>
-    <span class="meta">Guest lecture: “The Hybrid Media System and Modern Far-Right Media Strategies”, spring</span>
+    <a href="https://www.su.se/english/education/course-catalogue/mk/mk7133">Media and Politics in a Globalizing World (VT24)</a>
+    <span class="meta">Guest lecture: “The Hybrid Media System and Modern Far-Right Media Strategies”</span>
   </li>
 </ul>

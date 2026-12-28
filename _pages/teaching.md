@@ -1,15 +1,20 @@
 ---
-layout: page
-permalink: /teaching/
+layout: default
 title: teaching
-description: Course materials, schedules, and resources for classes taught.
-nav: true
-nav_order: 6
-calendar: true
+permalink: /teaching/
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+# Teaching
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
-
-{% include courses.liquid %}
+<ul>
+  <li>
+    Methods Project
+    <span class="meta">Seminar lead, master’s level</span>
+    <span class="meta">Department of Media Studies, Stockholm University, 2024–26</span>
+  </li>
+  <li>
+    Media and Politics in a Globalising World
+    <span class="meta">Guest lecture, master’s level</span>
+    <span class="meta">Department of Media Studies, Stockholm University, 2024–25</span>
+  </li>
+</ul>

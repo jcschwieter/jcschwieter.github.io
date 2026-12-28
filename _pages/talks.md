@@ -6,9 +6,16 @@ permalink: /talks/
 
 # Talks
 
-## Conference presentations
+I have presented my work at a variety of international academic conferences, including the General Conference of the European Consortium for Political Research (ECPR), the European Communication Conference (ECREA), the Annual Conference of the Association of Internet Researchers (AoIR), and the NordMedia Conference. Additionally, I have participated in invited panel discussions for policymakers and popular audiences.
 
+<details>
+<summary><h2>Conference presentations</h2></summary>
 <ul>
+    <li>
+    Association of Internet Researchers Annual Conference (AoIR 2026)
+    <span class="meta">From Street Activists To Online Influencers? Far-Right Self-Legitimisation Efforts During COVID-19 And Russia's War In Ukraine</span>
+    <span class="meta">Mexico City, 14-17 October 2026</span>
+  </li>
   <li>
     Political Studies Association (PSA) Annual Conference
     <span class="meta">Between Free Speech and Digital Sovereignty: A Comparison of European Far-Right Party Discourse on Online Harms and Social Media Regulation</span>
@@ -25,7 +32,7 @@ permalink: /talks/
     <span class="meta">Online, 1–2 December 2025</span>
   </li>
   <li>
-    Nordmedia25
+    NordMedia25
     <span class="meta">‘Trust Me, I’m Right’: Comparing Far-Right Influencer Communication Strategies on Telegram During the Ukraine War</span>
     <span class="meta">University of Southern Denmark, Odense, 13 August 2025</span>
   </li>
@@ -60,6 +67,7 @@ permalink: /talks/
     <span class="meta">University of Prague, September 2018</span>
   </li>
 </ul>
+</details>
 
 <details>
 <summary><h2>Invited talks</h2></summary>

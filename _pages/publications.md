@@ -6,6 +6,8 @@ permalink: /publications/
 
 # Publications
 
+Below you can browse a selection of my single- and co-authored publications, ranging from peer-reviewed articles and book chapters to research reports and policy briefs.
+
 <div class="search" id="search" hidden>
 <input type="search" id="search-input" placeholder="Search by title, author, year…" aria-label="Search publications" autocomplete="off">
 <p id="search-status" class="meta" role="status"></p>

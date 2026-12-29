@@ -23,7 +23,7 @@ Master’s-level teaching at the Department of Media Studies, Stockholm Universi
 <ul>
   <li>
     <a href="https://www.su.se/english/education/course-catalogue/mk/mk7129">Method Project (HT25)</a>
-    <span class="meta">Seminar instructor, autumn term</span>
+    <span class="meta">Seminar instructor</span>
   </li>
   <li>
     <a href="https://www.su.se/english/education/course-catalogue/mk/mk7133">Media and Politics in a Globalizing World (VT25)</a>
